@@ -1,0 +1,46 @@
+Feature,Mean_Absolute_SHAP
+cat__Contract_Month-to-month,0.07333380236954198
+num__tenure,0.05605137131615404
+cat__InternetService_Fiber optic,0.04419000654501349
+cat__OnlineSecurity_No,0.0361592895162941
+num__TotalCharges,0.0349251937011278
+cat__Contract_Two year,0.034264868752876224
+cat__TechSupport_No,0.031061121971800398
+cat__PaymentMethod_Electronic check,0.026544285674252387
+num__MonthlyCharges,0.02005090542288978
+cat__InternetService_DSL,0.017219658434708848
+cat__OnlineBackup_No,0.012423279897261452
+cat__OnlineSecurity_Yes,0.010644463744844101
+cat__PaperlessBilling_No,0.009883319164063323
+cat__PaperlessBilling_Yes,0.009415466591632518
+cat__StreamingMovies_No internet service,0.009394906807784448
+cat__Contract_One year,0.009282328515072972
+cat__TechSupport_Yes,0.008700889633509708
+cat__StreamingTV_Yes,0.007187674032395835
+cat__StreamingMovies_Yes,0.0071014998595067364
+cat__TechSupport_No internet service,0.006141458505330176
+cat__DeviceProtection_No,0.006046703681872427
+cat__StreamingTV_No internet service,0.005606358691318531
+cat__InternetService_No,0.005535493732894961
+cat__MultipleLines_Yes,0.005218314850818691
+cat__StreamingMovies_No,0.005135452928321794
+cat__MultipleLines_No,0.005117065337963534
+cat__OnlineBackup_Yes,0.00488703142078763
+cat__StreamingTV_No,0.004726082933085571
+cat__PaymentMethod_Credit card (automatic),0.004520386557715014
+cat__DeviceProtection_No internet service,0.004419317206533008
+cat__Dependents_Yes,0.004320777182115854
+cat__OnlineSecurity_No internet service,0.0042254997738921185
+num__SeniorCitizen,0.0040880457675282105
+cat__PaymentMethod_Bank transfer (automatic),0.0039349729097590495
+cat__Dependents_No,0.0038313723557430283
+cat__OnlineBackup_No internet service,0.003568288579404865
+cat__Partner_Yes,0.003393301340833398
+cat__Partner_No,0.003208253255545524
+cat__gender_Male,0.003048134103985694
+cat__gender_Female,0.002873289159598574
+cat__PaymentMethod_Mailed check,0.0026531658878723038
+cat__DeviceProtection_Yes,0.0019384269708540224
+cat__MultipleLines_No phone service,0.001660939286524005
+cat__PhoneService_No,0.0015828211387185732
+cat__PhoneService_Yes,0.0013719380048428588
